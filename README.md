@@ -1,6 +1,5 @@
 <div align="center">
-
-<img width="3168" height="1344" alt="readmefacc" src="https://github.com/user-attachments/assets/1459b694-6c20-4229-bf6d-53f9e1b2c536" />
+<img width="692" height="211" alt="lgofaccgiff" src="https://github.com/user-attachments/assets/da794856-3dc0-41a2-9cb2-4fbb42a8b0fb" />
 
 
 # FACC — Fundação de Apoio ao Desenvolvimento da Computação Científica
