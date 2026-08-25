@@ -96,4 +96,3 @@ Este perfil concentra os repositórios e ferramentas desenvolvidos pela equipe d
 <div align="center">
   <sub>© 2026 FACC — Fundação de Apoio ao Desenvolvimento da Computação Científica</sub>
 </div>
-# suportefacc
